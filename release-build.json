@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "status": "release-ready",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "channel": "Release",
   "format": "Windows standalone",
-  "date": "2026-11-26",
-  "sourceCommit": "22c2713f4d8d8b03defb9ab7e404c39a35bfb717",
-  "tag": "v1.4.1",
-  "releaseUrl": "https://github.com/Min10Studios/cassian-website/releases/tag/v1.4.1",
-  "downloadUrl": "https://github.com/Min10Studios/cassian-website/releases/download/v1.4.1/Cassian-1.4.1-Setup.exe",
+  "date": "2026-12-05",
+  "sourceCommit": "3aaacbd52a419b9cd254106048dce82185c919e1",
+  "tag": "v1.5.0",
+  "releaseUrl": "https://github.com/Min10Studios/cassian-website/releases/tag/v1.5.0",
+  "downloadUrl": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.0/Cassian-1.5.0-Setup.exe",
   "signed": false,
   "distribution": {
     "free": true,
@@ -28,69 +28,69 @@
   "restoredPresets": 8,
   "knownIssue": "High-gain rigs may expose idle input noise. Founder reported idle crackle through an AudioBox; gain staging, gate and EQ refinements are planned next. The earlier Drive-feedback report remains open.",
   "runtimeChecks": {
-    "nativeApplicationBuild": "PASS: standalone, scanner and embedded UI build",
-    "affectedLearnChecks": "PASS: 180 Learn/bass frontend cases; overlapping final spelling and curriculum checks; 28 chord qualities and 94 templates; 1476 native chord/root/inversion expectations",
-    "nativeLearnPlayback": "PASS: focused existing Learn playback target on the release build",
-    "browserIntegration": "PASS: 11 affected spelling, workshop, handedness and E-minor dominant cases",
+    "nativeApplicationBuild": "PASS: Windows standalone and scanner; exact production UI and Night Shift score embedded",
+    "affectedUiChecks": "PASS: 40 focused tests for Record, Band, rhythm looping, Harmony and navigation",
+    "originalJamRender": "PASS: 24-bit stereo WAV at 48 kHz in E minor at 90 BPM and C minor at 110 BPM, with headroom",
+    "extractedRuntime": "PASS: isolated Windows WebView2 check of guitar-only source, Harmony and native Night Shift loading",
     "installerPayloadEquality": {
       "status": "PASS",
       "files": 623
     },
-    "sourceArchiveIntegrity": "PASS: CRC and complete source hash manifest",
+    "sourceArchiveIntegrity": "PASS: all application source files match the source manifest",
     "cleanInstall": "NOT RUN",
-    "localUpgrade": "PASS: existing 1.4.0 installation updated to 1.4.1; all payload hashes and retained user files verified",
-    "liveAudioBoxListening": "NOT RUN for this patch",
+    "localUpgrade": "NOT RUN",
+    "liveAudioBoxListening": "NOT RUN for the public successor",
     "fullRegression": "NOT RUN"
   },
   "artifacts": [
     {
       "role": "installer",
-      "name": "Cassian-1.4.1-Setup.exe",
-      "bytes": 360113294,
-      "sha256": "3d25a7967987f24ad08e62a9dca0db15df1c5ee116b6c51da784a0762f793a09",
-      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.4.1/Cassian-1.4.1-Setup.exe"
+      "name": "Cassian-1.5.0-Setup.exe",
+      "bytes": 360256582,
+      "sha256": "4daea7760126d31c7a841df917c19330643de5391d7bf46603d2bd685f99195b",
+      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.0/Cassian-1.5.0-Setup.exe"
     },
     {
       "role": "application-source",
-      "name": "Cassian-1.4.1-Source.zip",
-      "bytes": 206195502,
-      "sha256": "93e89575274505a521c5cb040063adbf4a7b7ee7a62270c250277e3734d55980",
-      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.4.1/Cassian-1.4.1-Source.zip"
+      "name": "Cassian-1.5.0-Source.zip",
+      "bytes": 206227317,
+      "sha256": "250eda765639ea1e8b0c49a85e6bdf8b502f88f2e7fcb25472efc805e635b52f",
+      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.0/Cassian-1.5.0-Source.zip"
     },
     {
       "role": "model-source",
       "name": "Cassian-1.0.0-Model-Source.zip",
       "bytes": 38923822,
       "sha256": "b5d29d1c4b24536137e9c50dfe0dcd6d0a853b9b5e287624e4ea2c18c59aea49",
-      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.4.1/Cassian-1.0.0-Model-Source.zip"
+      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.0/Cassian-1.0.0-Model-Source.zip"
     },
     {
       "role": "restored-model-source",
       "name": "Cassian-1.2.2-MIT-Model-Source.zip",
       "bytes": 811132,
       "sha256": "7a5c45228663925627d21377cf64b1fed0d8974d67d5ee6d85337e8363278894",
-      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.4.1/Cassian-1.2.2-MIT-Model-Source.zip"
+      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.0/Cassian-1.2.2-MIT-Model-Source.zip"
     },
     {
       "role": "notices",
       "name": "NOTICES.txt",
-      "bytes": 5146,
-      "sha256": "21396b07a554446652c9ba991fed394174c10752c9c39663180ef3cc4b8e01bd",
-      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.4.1/NOTICES.txt"
+      "bytes": 5319,
+      "sha256": "3c52bc01df4e1420af1c97cbd68619e471c607464b17323931b7bad9420cfe2a",
+      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.0/NOTICES.txt"
     },
     {
       "role": "release-notes",
       "name": "RELEASE-NOTES.txt",
-      "bytes": 1178,
-      "sha256": "c3fd54fc4d32b1eab52b06b7b103a5da4ebbaab48f5f68da54a7e5f2720e090f",
-      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.4.1/RELEASE-NOTES.txt"
+      "bytes": 1029,
+      "sha256": "cc45dac0dd1266c9322ecc41c425fd7403208979f369426d30bcef278dc510c6",
+      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.0/RELEASE-NOTES.txt"
     },
     {
       "role": "source-recipe",
       "name": "SOURCE-RECIPE.json",
-      "bytes": 589,
-      "sha256": "c78448e956088353bb624bdc3c0f4267089e32667c2eca43d670dcc86bf4e7b9",
-      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.4.1/SOURCE-RECIPE.json"
+      "bytes": 546,
+      "sha256": "b2edd9765fe03b685c9cd0c32eed2707fc25e3079c6abc57d4616a1b8f37e51d",
+      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.0/SOURCE-RECIPE.json"
     }
   ],
   "learn": {
@@ -105,6 +105,23 @@
     "theoryCorrections": true,
     "scaleReference": true,
     "keyCorrectNoteSpelling": true,
-    "browserVersion": "0.2.1"
+    "browserVersion": "0.2.1",
+    "desktopHarmonyWorkshop": true
+  },
+  "record": {
+    "guitarOnly": true,
+    "liveInputMeter": true,
+    "livePeakTrace": true
+  },
+  "band": {
+    "guitarRhythmLoops": true,
+    "jamTracks": [
+      {
+        "name": "Night Shift",
+        "key": "E minor",
+        "bpm": 90,
+        "original": true
+      }
+    ]
   }
 }

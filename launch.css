@@ -6,6 +6,7 @@
 .launch-nav{display:flex;align-items:center;gap:24px;font-size:13px;color:var(--muted)}
 .launch-nav a{display:inline-flex;align-items:center;min-height:44px}
 .launch-nav a:hover,.launch-footer a:hover{color:var(--amber)}
+.launch-page :is(a,summary):focus-visible{outline:2px solid var(--amber);outline-offset:4px}
 .launch-hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:64px;padding:80px 0 54px}
 .launch-hero h1{font-size:clamp(54px,6vw,84px);margin-top:20px;line-height:1.02}
 .launch-lead{font-size:20px;line-height:1.6;max-width:31ch;margin-top:26px}
