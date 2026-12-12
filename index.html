@@ -12,10 +12,16 @@
   <meta property="og:title" content="Cassian 1.5.0 — Free guitar studio">
   <meta property="og:description" content="Record guitar on its own, loop rhythm parts with Band and write melody harmonies. Cassian is a free, offline guitar studio for Windows.">
   <meta property="og:url" content="https://min10studios.com/"><meta property="og:image" content="https://min10studios.com/assets/amp-uriel-actual-1280.ffe3666cccd9.webp">
+  <meta property="og:image:width" content="1280"><meta property="og:image:height" content="563">
   <meta property="og:image:alt" content="Uriel amp head in Cassian."><meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cassian 1.5.0 — Free guitar studio">
+  <meta name="twitter:description" content="Record a riff, loop a rhythm part and write a harmony. Free, offline guitar software for Windows.">
+  <meta name="twitter:image" content="https://min10studios.com/assets/amp-uriel-actual-1280.ffe3666cccd9.webp">
+  <meta name="twitter:image:alt" content="Uriel amplifier with Cassian’s actual in-app controls.">
   <link rel="icon" href="/assets/cassian-logo-192.png">
   <link rel="preload" as="image" href="/assets/amp-uriel-actual-1280.ffe3666cccd9.webp" imagesrcset="/assets/amp-uriel-actual-640.31e5baa6dec8.webp 640w, /assets/amp-uriel-actual-1280.ffe3666cccd9.webp 1280w" imagesizes="(max-width: 760px) calc(100vw - 40px), 620px" fetchpriority="high">
   <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/launch.css"><link rel="stylesheet" href="/uriel-release.css"><link rel="stylesheet" href="/learn-release140.css">
+  <link rel="stylesheet" href="/homepage.css">
 </head>
 <body class="launch-page">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -26,8 +32,8 @@
 <main id="main" tabindex="-1">
   <section class="launch-hero launch-shell" aria-labelledby="launch-title">
     <div><p class="eyebrow">CASSIAN 1.5.0 FOR WINDOWS</p><h1 id="launch-title">Record a riff.<br><em>Play over it.</em></h1>
-      <p class="launch-lead">Record guitar on its own, loop a rhythm part with Band, or write a second guitar part in Learn.</p>
-      <p class="launch-promise">Free. DRM-free. No subscriptions.</p>
+      <p class="launch-lead">Your guitar, a rhythm section and room for the next idea. Record a take, loop a rhythm part, or write a harmony.</p>
+      <ul class="launch-promise" aria-label="Cassian release essentials"><li>Free &amp; DRM-free</li><li>Works offline</li><li>No subscription</li></ul>
       <div class="launch-actions"><a class="button primary" href="#download">Download for Windows</a><a class="button outline" href="/learn/">Explore Learn</a></div>
       <p class="launch-small">No pledge or email signup is required to use Cassian.</p>
     </div>
@@ -38,11 +44,11 @@
       <p class="eyebrow">WHAT’S NEW IN CASSIAN 1.5.0</p>
       <h2 id="workspace-title">From a first take to a lead part.</h2>
     </div>
-    <div class="workflow-grid">
-      <article><h3>Record just your guitar</h3><p>Watch the input level and recording time live, then review the waveform of your take.</p></article>
-      <article><h3>Play lead over your own rhythm</h3><p>Record a rhythm part in bars and loop it in sync with Band while you play over it.</p></article>
-      <article><h3>Jam with Night Shift</h3><p>Play over an original E-minor track with guitar, bass and drums. Change the key or tempo to suit your practice.</p></article>
-      <article><h3>Write a melody harmony</h3><p>Build a melody, add a harmony and follow both parts in TAB with a left-handed fretboard option.</p></article>
+    <div class="workflow-grid workflow-overview">
+      <article><p class="workflow-label">Record</p><h3>Catch the first take.</h3><p>Record just your guitar. Watch the input level and recording time live, then review the waveform of your take.</p></article>
+      <article><p class="workflow-label">Band</p><h3>Be your own rhythm guitarist.</h3><p>Record a rhythm part in bars and loop it in sync with Band while you play over it.</p><a class="text-link" href="#band">Explore Band</a></article>
+      <article><p class="workflow-label">Jam Tracks</p><h3>Drop into Night Shift.</h3><p>Play over an original E-minor track with guitar, bass and drums. Change the key or tempo to suit your practice.</p></article>
+      <article><p class="workflow-label">Learn</p><h3>Find the second part.</h3><p>Build a melody, add a harmony and follow both parts in TAB with a left-handed fretboard option.</p><a class="text-link" href="/learn/">Try browser Learn</a></article>
     </div>
   </section>
   <section class="launch-section launch-shell" id="amps" aria-labelledby="amps-title">
@@ -70,8 +76,8 @@
         <figcaption>Viridian</figcaption>
       </figure>
     </div>
-    <div class="amp-settings release-110-settings">
-      <h3>Settings and curated presets.</h3>
+    <details class="amp-settings release-110-settings sound-reference">
+      <summary>Settings and curated presets</summary>
       <table>
         <caption>Dry presets clear the pedalboard. Audition a preset with Keep or Cancel.</caption>
         <thead><tr><th scope="col">Amp head</th><th scope="col">Settings</th><th scope="col">Curated presets</th></tr></thead>
@@ -83,9 +89,9 @@
           <tr><th scope="row">Viridian</th><td>Clean</td><td><ul><li>Glass Clean</li><li>Funk Clean</li><li>Chorus Clean</li></ul></td></tr>
         </tbody>
       </table>
-    </div>
-    <div class="amp-settings release-110-settings" id="restored-sounds">
-      <h3>Eight restored sound choices.</h3>
+    </details>
+    <details class="amp-settings release-110-settings sound-reference" id="restored-sounds">
+      <summary>Eight restored sound choices</summary>
       <p>These eight presets use six restored capture identities, with matched artwork. A complete rig includes its saved pedal settings.</p>
       <table>
         <caption>Restored presets included with Cassian 1.5.0.</caption>
@@ -101,7 +107,7 @@
           <tr><th scope="row">Iron lead</th><td>Complete rig</td></tr>
         </tbody>
       </table>
-    </div>
+    </details>
   </section>
   <section class="launch-section launch-pedal-section" id="pedals" aria-labelledby="pedals-title"><div class="launch-shell">
     <div class="launch-section-heading">
@@ -160,7 +166,7 @@
         <p class="eyebrow">WINDOWS STANDALONE</p>
         <h2 id="release-download-title">Download Cassian 1.5.0.</h2>
         <p>Free. DRM-free. No subscription or signup. Runs offline after installation.</p>
-        <p>Windows may show a publisher warning because this installer is unsigned.
+        <p class="installer-note"><strong>Unsigned installer.</strong> Windows may show a publisher warning.
           <a href="/security.html">Check the download with SHA-256</a> before running it.</p>
         <p>Open Record for guitar-only takes, Band for rhythm loops and Jam Tracks, or Learn for the Harmony Workshop.</p>
         <p class="launch-small"><a href="https://github.com/Min10Studios/cassian-website/releases/tag/v1.5.0">Read the release notes and check details</a>.</p>
@@ -169,9 +175,9 @@
         <p class="download-held">CASSIAN 1.5.0 / WINDOWS x64</p>
         <a class="button primary" id="release-150-installer" href="https://github.com/Min10Studios/cassian-website/releases/download/v1.5.0/Cassian-1.5.0-Setup.exe">Download Cassian 1.5.0</a>
         <div class="source-actions">
-          <a class="button outline" href="https://github.com/Min10Studios/cassian-website/releases/download/v1.5.0/Cassian-1.5.0-Source.zip">Matching application source</a>
-          <a class="button outline" href="https://github.com/Min10Studios/cassian-website/releases/download/v1.5.0/Cassian-1.0.0-Model-Source.zip">Ordinary model and IR source</a>
-          <a class="button outline" href="https://github.com/Min10Studios/cassian-website/releases/download/v1.5.0/Cassian-1.2.2-MIT-Model-Source.zip">Restored MIT model source</a>
+          <a class="button outline" href="https://github.com/Min10Studios/cassian-website/releases/download/v1.5.0/Cassian-1.5.0-Source.zip">Application source</a>
+          <a class="button outline" href="https://github.com/Min10Studios/cassian-website/releases/download/v1.5.0/Cassian-1.0.0-Model-Source.zip">Model + IR source</a>
+          <a class="button outline" href="https://github.com/Min10Studios/cassian-website/releases/download/v1.5.0/Cassian-1.2.2-MIT-Model-Source.zip">Restored MIT source</a>
         </div>
         <p class="launch-small">Use all three source companions. The ordinary model/IR archive
           keeps its original filename, <code>Cassian-1.0.0-Model-Source.zip</code>, and unchanged bytes.</p>
@@ -188,7 +194,7 @@
       </div>
     </div>
   </section>
-  <section class="launch-shell launch-faq" aria-labelledby="faq-title"><h2 id="faq-title">Before you download.</h2><details><summary>Is Cassian free?</summary><p>Yes. No pledge, email signup or subscription is required to use Cassian. The proposed Kickstarter supports development of the free software.</p></details><details><summary>Where are the credits and source?</summary><p>Look in the <a href="#release-source">download section</a> for the matching application source, model and IR source, and sound-bank notices. GitHub’s automatic source ZIP contains the website. Use the matching application source for Cassian and its dependencies.</p></details></section>
+  <section class="launch-shell launch-faq" aria-labelledby="faq-title"><h2 id="faq-title">Before you download.</h2><details><summary>Is Cassian free?</summary><p>Yes. No pledge, email signup or subscription is required to use Cassian. The proposed Kickstarter supports development of the free software.</p></details><details><summary>Can I try something in my browser?</summary><p><a href="/learn/">Open browser Learn</a> to explore progressions, the fretboard and TAB. It uses synthetic reference audio. The Windows app includes the guitar studio and Band.</p></details><details><summary>Does Cassian need an internet connection?</summary><p>The Windows app runs offline after installation. Download the installer and any source companions you need while connected.</p></details><details><summary>Where are the credits and source?</summary><p>Look in the <a href="#release-source">download section</a> for the matching application source, model and IR source, and sound-bank notices. GitHub’s automatic source ZIP contains the website. Use the matching application source for Cassian and its dependencies.</p></details></section>
   <section class="launch-shell launch-faq" id="backer-vip"><h2>Support development.</h2><p>A Kickstarter is planned to support development of free Cassian. The campaign and email signup are not live. No pledge or signup is required to use the app.</p></section>
 
 </main>
