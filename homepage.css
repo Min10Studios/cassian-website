@@ -1,10 +1,20 @@
 /* Cassian homepage refinement. Original project provenance: Crazaloth. */
 .launch-page {
+  /* Brand palette: graphite ground, ivory copy, brass actions. */
   --black: hsl(45 4% 8%);
   --surface: hsl(45 4% 11%);
   --panel: hsl(45 4% 14%);
   --line: hsl(45 6% 26%);
   --muted: hsl(45 7% 73%);
+  --white: #eeeae0;
+  --amber: #dabb7e;
+  --button-ink: #181710;
+  --button-hover: #e4c78f;
+  --highlight-wash: hsl(40 55% 66% / .12);
+  /* Supporting practice palette; these are Cassian's own digital colours. */
+  --practice-surface: #182a27;
+  --practice-text: #c0d3cb;
+  --practice-accent: #aecbbd;
   --motion-ease: cubic-bezier(.22, 1, .36, 1);
   background: var(--black);
   -webkit-font-smoothing: antialiased;
@@ -51,7 +61,7 @@
   z-index: -1;
   inset: auto -.08em .015em;
   height: .13em;
-  background: hsl(40 55% 66% / .12);
+  background: var(--highlight-wash);
   border-radius: .03em;
 }
 .launch-lead {
@@ -79,6 +89,8 @@
   padding: .875rem 1.25rem;
   transition: background-color 180ms var(--motion-ease), border-color 180ms var(--motion-ease);
 }
+.launch-page .button.primary { color: var(--button-ink); }
+.launch-page .button.primary:hover { background: var(--button-hover); border-color: var(--button-hover); }
 .launch-page .launch-small { font-size: .875rem; line-height: 1.7; }
 .launch-hero-art {
   border: 0;
@@ -128,6 +140,13 @@
 .pedal-details figure { border: 0; background: transparent; padding-inline: .75rem; }
 .pedal-details figcaption { margin-top: 1rem; font-size: .875rem; line-height: 1.65; }
 .pedal-details strong { font-size: 1.125rem; }
+.launch-page #band {
+  --muted: var(--practice-text);
+  background: var(--practice-surface);
+  border-radius: .5rem;
+  padding-inline: clamp(1rem, 3vw, 2.5rem);
+}
+.launch-page #band .eyebrow { color: var(--practice-accent); }
 .launch-learn { border-top: 0; }
 .download-panel { border: 1px solid var(--line); border-radius: .375rem; padding: 2.5rem; gap: 3rem; background: var(--surface); }
 .download-panel h2 { font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; }
