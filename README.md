@@ -2,7 +2,7 @@
 
 Production website: https://min10studios.com/
 
-Current release: Cassian 1.4.1 for Windows.
+Current release: Cassian 1.5.0 for Windows.
 Free, offline and subscription-free. Unsigned x64 standalone installer.
 
 This update includes smoother amp voicing and picking response, Band feel and intensity,
