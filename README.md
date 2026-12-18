@@ -2,7 +2,7 @@
 
 Production website: https://min10studios.com/
 
-Cassian 1.5.1 Preview 1 adds 27 genre packs, MIDI groove import and song sections. Cassian 1.5.0 remains the stable fallback.
+Cassian 1.5.1 adds 27 genre packs, MIDI groove import and song sections. Cassian 1.5.0 remains available.
 Free, offline and subscription-free. Unsigned x64 standalone installer.
 
 The previous release includes smoother amp voicing and picking response, Band feel and intensity,

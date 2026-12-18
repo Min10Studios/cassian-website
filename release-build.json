@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "status": "preview",
+  "status": "release-ready",
   "version": "1.5.1",
-  "channel": "Preview 1",
+  "channel": "Release",
   "format": "Windows standalone",
   "date": "2026-12-18",
   "sourceCommit": "a8d9d47f92fef5c9012742e3e8e9f6ba5a7d2241",
-  "tag": "v1.5.1-preview.1",
-  "releaseUrl": "https://github.com/Min10Studios/cassian-website/releases/tag/v1.5.1-preview.1",
-  "downloadUrl": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1-preview.1/Cassian-1.5.1-Preview-1-Setup.exe",
+  "tag": "v1.5.1",
+  "releaseUrl": "https://github.com/Min10Studios/cassian-website/releases/tag/v1.5.1",
+  "downloadUrl": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1/Cassian-1.5.1-Setup.exe",
   "signed": false,
   "distribution": {
     "free": true,
@@ -29,7 +29,7 @@
   "knownIssue": "High-gain tones can bring out idle input noise. The earlier Drive feedback report remains open. Older releases may be unable to load tones or songs saved with new features.",
   "runtimeChecks": {
     "nativeApplicationBuild": "PASS",
-    "affectedUiChecks": "82 of 83 passed. One picker test expects Ferrum after selecting the Uriel entry. Both loaded in the Windows app.",
+    "affectedUiChecks": "Earlier feature checks passed 82 of 83. The picker test expects Ferrum after choosing Uriel. Uriel and Ferrum both loaded in this build.",
     "layoutChecks": "The layout fixture expects seven capture recipes. This catalog contains eight.",
     "extractedRuntime": "PASS for Uriel, Ferrum, guitar-only recording controls, Harmony, genre pack selection, MIDI import controls and Night Shift loading.",
     "installerPayloadEquality": {
@@ -38,59 +38,60 @@
     },
     "sourceArchiveIntegrity": "PASS",
     "cleanInstall": "NOT RUN",
-    "localUpgrade": "PASS from 1.5.0 on Windows x64",
+    "localUpgrade": "PASS on Windows x64 over the earlier 1.5.1 installer",
     "liveAudioBoxListening": "NOT RUN",
-    "fullRegression": "NOT RUN"
+    "fullRegression": "NOT RUN",
+    "releaseLabel": "PASS in extracted and installed copies. Seven release label checks passed."
   },
   "artifacts": [
     {
       "role": "installer",
-      "name": "Cassian-1.5.1-Preview-1-Setup.exe",
-      "bytes": 360270651,
-      "sha256": "25b61625598a378675b6d48c72cf085c0029f4b1a256ac2aed753aacdca0b5d6",
-      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1-preview.1/Cassian-1.5.1-Preview-1-Setup.exe"
+      "name": "Cassian-1.5.1-Setup.exe",
+      "bytes": 360277022,
+      "sha256": "465cff90dae839e6c6ce989d43eb10ab3956a7cf3240f962876fac18110c71e4",
+      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1/Cassian-1.5.1-Setup.exe"
     },
     {
       "role": "application-source",
-      "name": "Cassian-1.5.1-Preview-1-Source.zip",
-      "bytes": 207352306,
-      "sha256": "a7a8128055c8b810814df417730399163162131ed71e1f5fe197379a8c5bd9c2",
-      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1-preview.1/Cassian-1.5.1-Preview-1-Source.zip"
+      "name": "Cassian-1.5.1-Source.zip",
+      "bytes": 207352095,
+      "sha256": "5fc08fc1416e5207c832e3b2902e4076c570eaaadc85dc0ef91bf608d85a69e9",
+      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1/Cassian-1.5.1-Source.zip"
     },
     {
       "role": "model-source",
       "name": "Cassian-1.0.0-Model-Source.zip",
       "bytes": 38923822,
       "sha256": "b5d29d1c4b24536137e9c50dfe0dcd6d0a853b9b5e287624e4ea2c18c59aea49",
-      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1-preview.1/Cassian-1.0.0-Model-Source.zip"
+      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1/Cassian-1.0.0-Model-Source.zip"
     },
     {
       "role": "restored-model-source",
       "name": "Cassian-1.2.2-MIT-Model-Source.zip",
       "bytes": 811132,
       "sha256": "7a5c45228663925627d21377cf64b1fed0d8974d67d5ee6d85337e8363278894",
-      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1-preview.1/Cassian-1.2.2-MIT-Model-Source.zip"
+      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1/Cassian-1.2.2-MIT-Model-Source.zip"
     },
     {
       "role": "notices",
       "name": "NOTICES.txt",
       "bytes": 5319,
       "sha256": "3c52bc01df4e1420af1c97cbd68619e471c607464b17323931b7bad9420cfe2a",
-      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1-preview.1/NOTICES.txt"
+      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1/NOTICES.txt"
     },
     {
       "role": "release-notes",
       "name": "RELEASE-NOTES.txt",
-      "bytes": 992,
-      "sha256": "51e36c2ee4a8629da9f74b3748d8f8eadfc89805f6e3b84d1fcda24c6d40153c",
-      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1-preview.1/RELEASE-NOTES.txt"
+      "bytes": 912,
+      "sha256": "16238a64ccf48116e9685f7fe0a6fbe2f0a6361570fbaa1baf0438124e8d938a",
+      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1/RELEASE-NOTES.txt"
     },
     {
       "role": "source-recipe",
       "name": "SOURCE-RECIPE.json",
-      "bytes": 749,
-      "sha256": "ca64971fd932fd3580b2c1609595c65e1eb24c31b9faa6bcc0d949a8853e82cc",
-      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1-preview.1/SOURCE-RECIPE.json"
+      "bytes": 727,
+      "sha256": "7e377332193f97c0161cfa0cba25c8e4836af7683f571f15631e017da382f82f",
+      "url": "https://github.com/Min10Studios/cassian-website/releases/download/v1.5.1/SOURCE-RECIPE.json"
     }
   ],
   "learn": {
@@ -128,6 +129,7 @@
     "songForm": true,
     "liveControls": true
   },
-  "localPatchSha256": "c44f8973b52f35407d00807f1e651e357998682ccf8bb60219153e852169ca6a",
-  "stableReleaseUrl": "https://github.com/Min10Studios/cassian-website/releases/tag/v1.5.0"
+  "localPatchSha256": "0ddfdd659904cc119a8071476047d5ed6841c4fd81ecca3811f3d80cb6eab849",
+  "stableReleaseUrl": "https://github.com/Min10Studios/cassian-website/releases/tag/v1.5.1",
+  "previousReleaseUrl": "https://github.com/Min10Studios/cassian-website/releases/tag/v1.5.0"
 }
