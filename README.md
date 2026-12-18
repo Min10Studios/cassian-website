@@ -2,10 +2,10 @@
 
 Production website: https://min10studios.com/
 
-Current release: Cassian 1.5.0 for Windows.
+Cassian 1.5.1 Preview 1 adds 27 genre packs, MIDI groove import and song sections. Cassian 1.5.0 remains the stable fallback.
 Free, offline and subscription-free. Unsigned x64 standalone installer.
 
-This update includes smoother amp voicing and picking response, Band feel and intensity,
+The previous release includes smoother amp voicing and picking response, Band feel and intensity,
 chord-aware bass and multi-bar Song Maker, rebalanced drives, seven-band EQ, refreshed
 effects and Ferrum Sweep Lead. Saved rigs retain their sound-version identity.
 
